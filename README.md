@@ -385,3 +385,30 @@ egy/
 - **Local HTTP Development**: Development builds target local HTTP (`127.0.0.1` or LAN IP); production deployments require an HTTPS reverse proxy and setting `API_BASE_URL` to an `https://` URL.
 - **Firestore Rules Deployment**: Updated `/users/{uid}` rules in `firestore.rules` must be deployed (`firebase deploy --only firestore:rules`) for live cloud profile sync.
 - **iOS Build Pending macOS**: iOS project settings, Podfile, AppIcons, and setup documentation were prepared on Windows; `pod install`, `GoogleService-Info.plist` placement, Xcode signing, and Simulator/iPhone verification must be run on macOS.
+
+---
+
+## Authors
+
+### Hossam Elshafay
+
+**Software Engineer | Flutter Developer**
+
+**Contribution:** Mobile Application Development, Software Architecture, UI/UX Implementation & API Integration.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hossam-elshafay-067595368/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hossamelshafay)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hossamelshafay@hotmail.com)
+
+---
+
+### Samah Elmenady
+
+**Generative AI Engineer**
+
+**Contribution:** AI Module Development.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samah-elmenady-9937182a2/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samahelmenady)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://samahelmenady.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samahelmenady@gmail.com)
